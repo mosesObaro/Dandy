@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0B2CA8C62E7A8E1C0005969A /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 0B2CA8C52E7A8E1C0005969A /* IQKeyboardManagerSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		0B2CA8922E79C4C10005969A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -37,6 +41,20 @@
 			);
 			target = 0B2CA87A2E79C4BF0005969A /* Dandy */;
 		};
+		0B2CA8B72E79C64F0005969A /* Exceptions for "Dandy" folder in "DandyTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/countries.json,
+			);
+			target = 0B2CA8902E79C4C10005969A /* DandyTests */;
+		};
+		0B2CA8B82E79C64F0005969A /* Exceptions for "Dandy" folder in "DandyUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/countries.json,
+			);
+			target = 0B2CA89A2E79C4C10005969A /* DandyUITests */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +62,8 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				0B2CA8A32E79C4C10005969A /* Exceptions for "Dandy" folder in "Dandy" target */,
+				0B2CA8B72E79C64F0005969A /* Exceptions for "Dandy" folder in "DandyTests" target */,
+				0B2CA8B82E79C64F0005969A /* Exceptions for "Dandy" folder in "DandyUITests" target */,
 			);
 			path = Dandy;
 			sourceTree = "<group>";
@@ -65,6 +85,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0B2CA8C62E7A8E1C0005969A /* IQKeyboardManagerSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +146,7 @@
 			);
 			name = Dandy;
 			packageProductDependencies = (
+				0B2CA8C52E7A8E1C0005969A /* IQKeyboardManagerSwift */,
 			);
 			productName = Dandy;
 			productReference = 0B2CA87B2E79C4BF0005969A /* Dandy.app */;
@@ -208,6 +230,9 @@
 			);
 			mainGroup = 0B2CA8722E79C4BF0005969A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0B2CA8C42E7A8E1C0005969A /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0B2CA87C2E79C4BF0005969A /* Products */;
 			projectDirPath = "";
@@ -569,6 +594,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0B2CA8C42E7A8E1C0005969A /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hackiftekhar/IQKeyboardManager";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0B2CA8C52E7A8E1C0005969A /* IQKeyboardManagerSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0B2CA8C42E7A8E1C0005969A /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
+			productName = IQKeyboardManagerSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0B2CA8732E79C4BF0005969A /* Project object */;
 }
